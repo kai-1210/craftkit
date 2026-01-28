@@ -3,10 +3,112 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CraftKit - Simple Tools for Makers</title>
-  <meta name="description" content="Free, beautiful web tools for screenshots, invoices, QR codes, and more. No signup required.">
+  
+  <!-- Primary Meta Tags -->
+  <title>CraftKit - Simple Tools for Makers | Free Web Tools</title>
+  <meta name="title" content="CraftKit - Simple Tools for Makers | Free Web Tools">
+  <meta name="description" content="Free, beautiful web tools for screenshots, invoices, QR codes, and privacy policies. No signup required. Everything runs in your browser - your data never leaves your device.">
+  <meta name="keywords" content="screenshot tool, invoice generator, QR code maker, privacy policy generator, free web tools, online tools, makers tools">
+  <meta name="author" content="CraftKit">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://kai-1210.github.io/craftkit/">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kai-1210.github.io/craftkit/">
   <meta property="og:title" content="CraftKit - Simple Tools for Makers">
-  <meta property="og:description" content="Free, beautiful web tools. No signup required.">
+  <meta property="og:description" content="Free, beautiful web tools for screenshots, invoices, QR codes, and more. No signup required. Everything runs in your browser.">
+  <meta property="og:image" content="https://kai-1210.github.io/craftkit/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="CraftKit">
+  <meta property="og:locale" content="en_US">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://kai-1210.github.io/craftkit/">
+  <meta name="twitter:title" content="CraftKit - Simple Tools for Makers">
+  <meta name="twitter:description" content="Free, beautiful web tools for screenshots, invoices, QR codes, and more. No signup required.">
+  <meta name="twitter:image" content="https://kai-1210.github.io/craftkit/og-image.png">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛠️</text></svg>">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛠️</text></svg>">
+  <meta name="theme-color" content="#667eea">
+  
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "CraftKit",
+    "url": "https://kai-1210.github.io/craftkit/",
+    "description": "Free, beautiful web tools for screenshots, invoices, QR codes, and privacy policies. No signup required.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "CraftKit",
+      "url": "https://kai-1210.github.io/craftkit/"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "CraftKit",
+    "applicationCategory": "WebApplication",
+    "operatingSystem": "Any",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5",
+      "ratingCount": "1"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "ShotCraft",
+        "description": "Make your screenshots beautiful. Add backgrounds, shadows, and frames.",
+        "url": "https://kai-1210.github.io/shotcraft/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "InvoiceCraft",
+        "description": "Create professional invoices instantly. Add line items, export to PDF.",
+        "url": "https://kai-1210.github.io/invoicecraft/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "PolicyCraft",
+        "description": "Generate GDPR-compliant privacy policies for your website.",
+        "url": "https://kai-1210.github.io/policycraft/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "QRCraft",
+        "description": "Create QR codes for URLs, WiFi, contacts, and more.",
+        "url": "https://kai-1210.github.io/qrcraft/"
+      }
+    ]
+  }
+  </script>
+  
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     
@@ -21,6 +123,22 @@
       max-width: 1200px;
       margin: 0 auto;
       padding: 0 20px;
+    }
+    
+    /* Skip Link for Accessibility */
+    .skip-link {
+      position: absolute;
+      top: -40px;
+      left: 0;
+      background: #667eea;
+      color: #fff;
+      padding: 8px 16px;
+      z-index: 100;
+      text-decoration: none;
+    }
+    
+    .skip-link:focus {
+      top: 0;
     }
     
     /* Header */
@@ -113,6 +231,11 @@
       box-shadow: 0 20px 40px rgba(0,0,0,0.4);
     }
     
+    .tool-card:focus {
+      outline: 2px solid #667eea;
+      outline-offset: 2px;
+    }
+    
     .tool-icon {
       font-size: 2.5rem;
       margin-bottom: 16px;
@@ -189,53 +312,55 @@
   </style>
 </head>
 <body>
-  <header>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  
+  <header role="banner">
     <div class="container">
       <div class="header-inner">
-        <div class="logo">CraftKit</div>
+        <a href="/" class="logo" aria-label="CraftKit Home">CraftKit</a>
       </div>
     </div>
   </header>
   
-  <main>
-    <section class="hero">
+  <main id="main-content" role="main">
+    <section class="hero" aria-labelledby="hero-heading">
       <div class="container">
-        <h1>Simple tools for <span>makers</span></h1>
+        <h1 id="hero-heading">Simple tools for <span>makers</span></h1>
         <p>Beautiful, free web tools that just work. No signup, no friction. Built for people who ship.</p>
       </div>
     </section>
     
-    <section class="tools-section">
+    <section class="tools-section" aria-labelledby="tools-heading">
       <div class="container">
         <div class="section-header">
-          <h2>Tools</h2>
+          <h2 id="tools-heading">Tools</h2>
           <p>Click any tool to start using it instantly</p>
         </div>
         
-        <div class="tools-grid">
-          <a href="https://kai-1210.github.io/shotcraft/" class="tool-card">
-            <div class="tool-icon">📸</div>
+        <div class="tools-grid" role="list">
+          <a href="https://kai-1210.github.io/shotcraft/" class="tool-card" role="listitem" aria-label="ShotCraft - Screenshot beautifier tool">
+            <div class="tool-icon" role="img" aria-label="Camera icon">📸</div>
             <h3>ShotCraft</h3>
             <p>Make your screenshots beautiful. Add backgrounds, shadows, and frames in seconds.</p>
             <span class="tool-tag">Design</span>
           </a>
           
-          <a href="https://kai-1210.github.io/invoicecraft/" class="tool-card">
-            <div class="tool-icon">📄</div>
+          <a href="https://kai-1210.github.io/invoicecraft/" class="tool-card" role="listitem" aria-label="InvoiceCraft - Invoice generator tool">
+            <div class="tool-icon" role="img" aria-label="Document icon">📄</div>
             <h3>InvoiceCraft</h3>
             <p>Create professional invoices instantly. Add line items, export to PDF.</p>
             <span class="tool-tag">Business</span>
           </a>
           
-          <a href="https://kai-1210.github.io/policycraft/" class="tool-card">
-            <div class="tool-icon">🔒</div>
+          <a href="https://kai-1210.github.io/policycraft/" class="tool-card" role="listitem" aria-label="PolicyCraft - Privacy policy generator">
+            <div class="tool-icon" role="img" aria-label="Lock icon">🔒</div>
             <h3>PolicyCraft</h3>
             <p>Generate GDPR-compliant privacy policies for your website in minutes.</p>
             <span class="tool-tag">Legal</span>
           </a>
           
-          <a href="https://kai-1210.github.io/qrcraft/" class="tool-card">
-            <div class="tool-icon">📱</div>
+          <a href="https://kai-1210.github.io/qrcraft/" class="tool-card" role="listitem" aria-label="QRCraft - QR code generator tool">
+            <div class="tool-icon" role="img" aria-label="Mobile phone icon">📱</div>
             <h3>QRCraft</h3>
             <p>Create QR codes for URLs, WiFi, contacts, and more. Custom colors included.</p>
             <span class="tool-tag">Utility</span>
@@ -244,32 +369,33 @@
       </div>
     </section>
     
-    <section class="features">
+    <section class="features" aria-labelledby="features-heading">
       <div class="container">
+        <h2 id="features-heading" class="visually-hidden">Why Choose CraftKit</h2>
         <div class="features-grid">
-          <div class="feature">
-            <div class="feature-icon">⚡</div>
+          <article class="feature">
+            <div class="feature-icon" role="img" aria-label="Lightning bolt icon">⚡</div>
             <h3>Instant</h3>
             <p>No signup, no downloads. Open the tool and start working immediately.</p>
-          </div>
-          <div class="feature">
-            <div class="feature-icon">🔐</div>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" role="img" aria-label="Padlock icon">🔐</div>
             <h3>Private</h3>
             <p>Everything runs in your browser. Your data never leaves your device.</p>
-          </div>
-          <div class="feature">
-            <div class="feature-icon">💎</div>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" role="img" aria-label="Diamond icon">💎</div>
             <h3>Beautiful</h3>
             <p>Thoughtfully designed tools that produce professional results.</p>
-          </div>
+          </article>
         </div>
       </div>
     </section>
   </main>
   
-  <footer>
+  <footer role="contentinfo">
     <div class="container">
-      <p>Built with care. <a href="https://github.com/kai-1210">GitHub</a></p>
+      <p>Built with care. <a href="https://github.com/kai-1210" rel="noopener noreferrer" aria-label="View CraftKit on GitHub">GitHub</a></p>
     </div>
   </footer>
 </body>

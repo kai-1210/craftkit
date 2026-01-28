@@ -1,0 +1,8 @@
+# robots.txt for CraftKit
+# https://kai-1210.github.io/craftkit/
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://kai-1210.github.io/craftkit/sitemap.xml
